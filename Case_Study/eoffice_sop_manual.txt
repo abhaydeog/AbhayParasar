@@ -1,0 +1,39 @@
+
+NATIONAL INFORMATICS CENTRE (NIC)
+
+Section 1.1: Digital Signature Certificate
+
+All electronic files moved for financial approval
+above Rs. 25,000 must be digitally signed using
+Class-3 DSC or Aadhaar-based eSign.
+
+Unsigned green-sheet notings are treated as
+draft remarks and are not valid for audit clearance.
+
+Section 2.4: File Movement and TAT
+
+Routine administrative e-Files must not remain
+pending at any single desk for more than
+3 working days.
+
+Urgent files marked Red Flag must be processed
+within 24 hours.
+
+Officers on leave for more than 2 days must
+activate Auto-Forward / Link Officer delegation.
+
+Section 3.2: VPN and Authentication
+
+Access outside NICNET / SWAN is permitted
+only through official NIC VPN and Parichay 2FA.
+
+Sharing credentials or OTPs is prohibited.
+
+Section 4.0: Digitization of Physical Dak
+
+Physical letters scanned at 200 DPI in PDF/A,
+diarized and verified by CRU must be retained
+in the CRU guard file for 6 months.
+
+After 6 months, non-statutory correspondence
+may be weeded out with Section Officer approval.
